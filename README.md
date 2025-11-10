@@ -62,6 +62,17 @@ The requirements for Paymenter are the following:
 - PHP (8.2 or higher)
 - Composer
 
+## Quick Start / Hızlı Başlangıç
+
+```bash
+# Run the system / Sistemi çalıştır
+./start.sh
+```
+
+Then open your browser and navigate to: **http://localhost:8000**
+
+📖 **For Turkish users**: See [BASLANGIC.md](BASLANGIC.md) for detailed Turkish documentation / Türkçe detaylı dokümantasyon için [BASLANGIC.md](BASLANGIC.md) dosyasına bakınız.
+
 ## Installation & Documentation
 For a detailed explanation of how to install and configure Paymenter, take a look at our [documentation here](https://paymenter.org/docs/getting-started/introduction/)!
 - Or, get additional help via [Community Discord](https://discord.gg/xB4UUT3XQg).
